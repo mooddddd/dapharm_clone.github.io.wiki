@@ -2,7 +2,7 @@ Welcome to the dapharm_clone wiki!
 
 어제 적고서는 그냥 꺼버림...
 
-done
+## done
 - html 레이아웃을 어떻게 나누면 좋을지 한번 잡아봄
 ![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FMureG%2FbtrSkEkHfHO%2FaCETkWVLnkr1JcKUWoe1g1%2Fimg.png)
 대충 이런식...
