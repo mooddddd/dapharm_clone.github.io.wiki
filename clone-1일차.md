@@ -3,17 +3,17 @@ Welcome to the dapharm_clone wiki!
 어제 적고서는 그냥 꺼버림...
 
 done
-1. html 레이아웃을 어떻게 나누면 좋을지 한번 잡아봄
+- html 레이아웃을 어떻게 나누면 좋을지 한번 잡아봄
 ![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FMureG%2FbtrSkEkHfHO%2FaCETkWVLnkr1JcKUWoe1g1%2Fimg.png)
 대충 이런식...
 
-2. (util) ul-li로 각각 리스트 만들어줌
-3. (util) 만든 li들 위치 조정하면서 백그라운드에 색 넣음 
+- (util) ul-li로 각각 리스트 만들어줌
+- (util) 만든 li들 위치 조정하면서 백그라운드에 색 넣음 
 -> 처음에는 그냥 backgroud에 컬러를 넣어서 작업하려다가, 하단에 민트색 선이 있어 홈페이지와 똑같이 이미지로 처리함
-4. (util) li에 커서를 올리면 "새창으로 이동"이 뜨면서 해당 게시판이 새 창으로 뜨도록 설정 + 이동할 링크까지 걸어줌
+- (util) li에 커서를 올리면 "새창으로 이동"이 뜨면서 해당 게시판이 새 창으로 뜨도록 설정 + 이동할 링크까지 걸어줌
 -> a 엘리먼트에 title, target 속성을 주어 설정
 
-5. (header) 로고 및 li로 메뉴 생성, 위치 잡아주고 hover로 메뉴 폰트에 색 들어가도록 설정
+- (header) 로고 및 li로 메뉴 생성, 위치 잡아주고 hover로 메뉴 폰트에 색 들어가도록 설정
 -> hover를 a에 걸어주었음!
 
 todo
