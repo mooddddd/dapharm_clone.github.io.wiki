@@ -2,6 +2,8 @@
 - (main_visual) 이미지 슬라이드 구현하기-js
 - (main_visual) 버튼 js 효과 제외하고 전부 완료
 - (container) left, center 시각적 구현 완료
+![image](https://user-images.githubusercontent.com/116302592/204776611-7e535875-1041-4bff-a14b-5708be469e69.png)
+
 - (container) search 창 완료
 
 
