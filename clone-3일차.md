@@ -3,11 +3,7 @@
 - (main_visual) 버튼 js 효과 제외하고 전부 완료
 - (container) left, center 시각적 구현 완료
 
-![image](https://user-images.githubusercontent.com/116302592/204776611-7e535875-1041-4bff-a14b-5708be469e69.png)
-
-![image](https://user-images.githubusercontent.com/116302592/204776841-754449de-6780-46b5-ab09-58245519faf0.png)
-
-![image](https://user-images.githubusercontent.com/116302592/204776928-9499bc85-d4ff-42f7-a35b-a07d282593c7.png)
+![image](https://user-images.githubusercontent.com/116302592/204776611-7e535875-1041-4bff-a14b-5708be469e69.png) ![image](https://user-images.githubusercontent.com/116302592/204776841-754449de-6780-46b5-ab09-58245519faf0.png)  ![image](https://user-images.githubusercontent.com/116302592/204776928-9499bc85-d4ff-42f7-a35b-a07d282593c7.png)
 
 (left, center, right)
 
