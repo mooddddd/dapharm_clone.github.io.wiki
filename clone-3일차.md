@@ -1,11 +1,11 @@
-##done
+## done
 - (main_visual) 이미지 슬라이드 구현하기-js
 - (main_visual) 버튼 js 효과 제외하고 전부 완료
 - (container) left, center 시각적 구현 완료
 - (container) search 창 완료
 
 
-##to do
+## to do
 - (header) 자바스크립트 -> 잠시 보류
 - (main_visual) play_box 버튼으로 이미지 앞뒤로 움직이게 만들기
 - (container) left 상단 이미지 슬라이드 js 구현
@@ -13,6 +13,6 @@
 - (header & container) 버튼 클릭하면 좌우로 움직이는 거 구현
 - (container) rigth 검색 안 눌리는 이슈 해결
 
-##log
+## log
 - 내일은 js 위주로 끝내고 나머지 작업을 마쳐야겠다,,,,
 - 진짜 꼭 넣고싶다 header js 효과...ㅠㅠ..............
